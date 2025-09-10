@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(10, 10, 10);
+}
+
+#main-title {
+    color: white;
+    text-align: center;
+    font: Verdana;
+    font-size: 50px;
+}
+
+#description-title {
+    color: white;
+    font-size: 30px;
+}
+
+.ingredients {
+    color: white;
+}
+
+.description {
+    color: white;
+}
+
+#list {
+    color: white;
+}
+
+.list {
+    color: white;
+}
+
+#steps {
+    color: white;
+}
